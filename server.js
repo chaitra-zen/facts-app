@@ -5,7 +5,7 @@ const app = express();
 app.use(cors());
 
 app.get("/", (req, res) => {
-  res.send("Backend is running");
+  res.send("Backend is running"); 
 });
 
 app.get("/api/facts", (req, res) => {
