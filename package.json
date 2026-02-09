@@ -1,6 +1,7 @@
 {
   "name": "facts-backend",
   "version": "1.0.0",
+  "description": "Backend API for Facts App",
   "main": "server.js",
   "type": "commonjs",
   "scripts": {
