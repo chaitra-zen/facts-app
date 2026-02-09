@@ -68,3 +68,19 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+### How I Developed This Application
+
+I developed this application using [mention technologies/languages/frameworks you used, e.g., React, Node.js, Express, MongoDB].
+I structured the frontend using [React/HTML/CSS] and ensured it is responsive and user-friendly.
+The backend API was developed using [Node.js/Express] with endpoints to handle [briefly explain main functionalities].
+I integrated the frontend with the backend API to fetch and display data dynamically.
+GitHub was used for version control, and the project was deployed using [mention hosting, e.g., Render].
+
+### What I Learnt in this Exercise
+
+Learned how to integrate frontend and backend effectively.
+Gained experience in API development and consumption.
+Improved skills in project structuring, documentation, and deployment.
+Practiced using Git and GitHub for version control and collaboration.
+Learned to troubleshoot real-time issues during development and deployment
